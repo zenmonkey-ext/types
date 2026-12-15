@@ -1,0 +1,38 @@
+{
+  "name": "@zenmonkey-ext/types",
+  "version": "1.0.0",
+  "description": "TypeScript declarations for Zenmonkey userscript APIs (GM_*, GM.*, window.*).",
+  "license": "GPL-3.0",
+  "types": "index.d.ts",
+  "files": [
+    "index.d.ts",
+    "tsconfig.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenmonkey-ext/types.git"
+  },
+  "homepage": "https://zenmonkey-ext.github.io/types/readme/",
+  "bugs": {
+    "url": "https://github.com/zenmonkey-ext/types/issues"
+  },
+  "keywords": [
+    "zenmonkey",
+    "userscript",
+    "tampermonkey",
+    "violentmonkey",
+    "greasemonkey",
+    "types",
+    "typescript"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
